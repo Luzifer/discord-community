@@ -8,7 +8,7 @@ require (
 	github.com/Luzifer/go_helpers/backoff v0.5.4
 	github.com/Luzifer/go_helpers/env v0.5.4
 	github.com/Luzifer/go_helpers/http v0.12.12
-	github.com/Luzifer/korvike/functions v1.3.1
+	github.com/Luzifer/korvike/functions v1.4.0
 	github.com/Luzifer/rconfig/v2 v2.6.3
 	github.com/Masterminds/sprig/v3 v3.3.0
 	github.com/bwmarrin/discordgo v0.29.0
@@ -48,7 +48,7 @@ require (
 	github.com/shopspring/decimal v1.4.0 // indirect
 	github.com/spf13/cast v1.10.0 // indirect
 	github.com/spf13/pflag v1.0.10 // indirect
-	github.com/yuin/goldmark/v2 v2.1.16 // indirect
+	github.com/yuin/goldmark/v2 v2.2.0 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
